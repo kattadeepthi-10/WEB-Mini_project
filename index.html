@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ember &amp; Oak — Wood-fired Kitchen</title>
+  <meta name="description" content="Seasonal wood-fired dining. See the menu, opening hours and book a table at Ember & Oak." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site">
+
+    <!-- ===== Navigation ===== -->
+    <header class="nav">
+      <a href="#top" class="logo">Ember <span>&amp;</span> Oak</a>
+      <nav>
+        <a href="#menu">Menu</a>
+        <a href="#about">Story</a>
+        <a href="#visit">Visit</a>
+        <a href="#reserve" class="btn btn-small">Reserve</a>
+      </nav>
+    </header>
+
+    <!-- ===== Hero ===== -->
+    <section id="top" class="hero">
+      <img src="restaurant-interior.webp" alt="Candlelit dining room at Ember & Oak" width="1600" height="912" />
+      <div class="hero-content">
+        <p class="eyebrow">Wood-fired kitchen · Est. 2014</p>
+        <h1>Food cooked slowly,<br /><em>over open flame.</em></h1>
+        <p class="lead">Seasonal plates, natural wines and a room that glows. Join us for dinner six nights a week.</p>
+        <div class="actions">
+          <a href="#reserve" class="btn">Book a table</a>
+          <a href="#menu" class="btn btn-ghost">View menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Signature dishes ===== -->
+    <section class="featured">
+      <p class="eyebrow">Signature dishes</p>
+      <h2>From our fire</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="dish-pasta.webp" alt="Wild Mushroom Tagliatelle" width="816" height="816" loading="lazy" />
+          <div class="card-body"><h3>Wild Mushroom Tagliatelle</h3><span>$24</span></div>
+        </article>
+        <article class="card">
+          <img src="dish-salmon.webp" alt="Seared Salmon" width="816" height="816" loading="lazy" />
+          <div class="card-body"><h3>Seared Salmon</h3><span>$29</span></div>
+        </article>
+        <article class="card">
+          <img src="dish-tart.webp" alt="Dark Chocolate Tart" width="816" height="816" loading="lazy" />
+          <div class="card-body"><h3>Dark Chocolate Tart</h3><span>$11</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Menu ===== -->
+    <section id="menu" class="menu">
+      <p class="eyebrow">The menu</p>
+      <h2>Tonight's offering</h2>
+      <div class="menu-grid">
+
+        <div>
+          <h3 class="menu-cat">Starters</h3>
+          <div class="menu-item">
+            <div class="menu-line"><h4>Burrata &amp; Heirloom Tomato</h4><span class="dots"></span><strong>$14</strong></div>
+            <p>Basil oil, smoked sea salt, grilled sourdough</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-line"><h4>Charred Octopus</h4><span class="dots"></span><strong>$18</strong></div>
+            <p>Romesco, crispy potatoes, lemon</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-line"><h4>Roasted Beet Salad</h4><span class="dots"></span><strong>$12</strong></div>
+            <p>Whipped goat cheese, walnuts, honey</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="menu-cat">Mains</h3>
+          <div class="menu-item">
+            <div class="menu-line"><h4>Wild Mushroom Tagliatelle</h4><span class="dots"></span><strong>$24</strong></div>
+            <p>Hand-cut pasta, parmesan, thyme butter</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-line"><h4>Seared Salmon</h4><span class="dots"></span><strong>$29</strong></div>
+            <p>Herb butter, charred lemon, greens</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-line"><h4>Oak-fired Ribeye</h4><span class="dots"></span><strong>$42</strong></div>
+            <p>12oz, bone marrow jus, rosemary fries</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="menu-cat">Desserts</h3>
+          <div class="menu-item">
+            <div class="menu-line"><h4>Dark Chocolate Tart</h4><span class="dots"></span><strong>$11</strong></div>
+            <p>Raspberries, gold leaf, crème fraîche</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-line"><h4>Burnt Honey Panna Cotta</h4><span class="dots"></span><strong>$10</strong></div>
+            <p>Poached pear, pistachio crumb</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== Story ===== -->
+    <section id="about" class="about">
+      <div>
+        <p class="eyebrow">Our story</p>
+        <h2>A kitchen built around one oak-burning hearth.</h2>
+      </div>
+      <p>Every dish passes through the fire — vegetables from farms within fifty miles, fish from the morning boat, bread baked in the embers. We keep the menu short so everything on it is at its best.</p>
+    </section>
+
+    <!-- ===== Reservations ===== -->
+    <section id="reserve" class="reserve">
+      <div class="reserve-box">
+        <p class="eyebrow">Reservations</p>
+        <h2>Save your seat</h2>
+        <form onsubmit="event.preventDefault(); alert('Thank you! We will confirm your table by email.');">
+          <label>Name<input required placeholder="Your name" /></label>
+          <label>Email<input type="email" required placeholder="you@example.com" /></label>
+          <label>Date<input type="date" required /></label>
+          <label>Guests
+            <select>
+              <option>1</option><option selected>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8</option>
+            </select>
+          </label>
+          <button type="submit" class="btn full">Request table</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer id="visit" class="footer">
+      <div><h3 class="logo">Ember <span>&amp;</span> Oak</h3><p>Wood-fired kitchen &amp; wine bar</p></div>
+      <div><h4>Find us</h4><p>218 Harbor Street<br />Portland, OR 97204</p></div>
+      <div><h4>Hours</h4><p>Tue–Thu 5pm–10pm<br />Fri–Sun 5pm–11pm<br />Monday closed</p></div>
+      <div><h4>Contact</h4><p>(503) 555-0142<br />hello@emberandoak.com</p></div>
+    </footer>
+
+  </div>
+</body>
+</html>
