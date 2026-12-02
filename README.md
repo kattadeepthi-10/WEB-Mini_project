@@ -1,4 +1,4 @@
-# Mini_project-Deepthi
+## Profile
 ## Name: Katta Deepthi 
 ## Branch : CSE-2
 ## Roll no. : 26000089
